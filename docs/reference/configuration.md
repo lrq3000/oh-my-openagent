@@ -50,7 +50,7 @@ Priority order (project overrides user):
 | Platform    | Path                                      |
 | ----------- | ----------------------------------------- |
 | macOS/Linux | `~/.config/opencode/oh-my-opencode.jsonc` |
-| Windows     | `%APPDATA%\opencode\oh-my-opencode.jsonc` |
+| Windows     | `%USERPROFILE%\.config\opencode\oh-my-opencode.jsonc` |
 
 JSONC supports `// line comments`, `/* block comments */`, and trailing commas.
 
